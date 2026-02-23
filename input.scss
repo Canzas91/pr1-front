@@ -1,0 +1,43 @@
+$main-color: #3498db;
+$card-bg: #f3f3f3;
+
+// миксин кнопки
+@mixin button-style($color) {
+  padding: 10px 15px;
+  background: $color;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.product {
+  width: 220px;
+  padding: 15px;
+  background: $card-bg;
+  border-radius: 10px;
+  text-align: center;
+
+  &__image {
+    width: 100%;
+    border-radius: 8px;
+  }
+
+  &__title {
+    margin: 10px 0;
+  }
+
+  &__desc {
+    font-size: 14px;
+    color: #555;
+  }
+  &__price {
+    font-size: 20px;
+    color: #555;
+  }
+
+  &__btn {
+    @include button-style($main-color);
+    margin-top: 10px;
+  }
+}

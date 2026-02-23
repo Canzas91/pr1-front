@@ -1,0 +1,33 @@
+.product {
+  width: 220px;
+  padding: 15px;
+  background: #f3f3f3;
+  border-radius: 10px;
+  text-align: center;
+}
+.product__image {
+  width: 100%;
+  border-radius: 8px;
+}
+.product__title {
+  margin: 10px 0;
+}
+.product__desc {
+  font-size: 14px;
+  color: #555;
+}
+.product__price {
+  font-size: 20px;
+  color: #555;
+}
+.product__btn {
+  padding: 10px 15px;
+  background: #3498db;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/*# sourceMappingURL=scss.css.map */
